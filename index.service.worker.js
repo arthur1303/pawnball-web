@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797481474|6295811';
+const CACHE_VERSION = '1797482473|5978446';
 /** @type {string} */
 const CACHE_PREFIX = 'Projeto PawnBall-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
